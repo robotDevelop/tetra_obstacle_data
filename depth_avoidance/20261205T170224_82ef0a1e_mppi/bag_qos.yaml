@@ -1,0 +1,20 @@
+/global_costmap/costmap:
+  depth: 10
+  durability: transient_local
+  history: keep_last
+  reliability: reliable
+/local_costmap/costmap:
+  depth: 10
+  durability: transient_local
+  history: keep_last
+  reliability: reliable
+/map:
+  depth: 10
+  durability: transient_local
+  history: keep_last
+  reliability: reliable
+/tf_static:
+  depth: 10
+  durability: transient_local
+  history: keep_last
+  reliability: reliable

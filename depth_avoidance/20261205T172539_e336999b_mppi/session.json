@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-12-05T17:25:39.338+00:00",
+  "session_id": "20261205T172539_e336999b_mppi",
+  "options": {
+    "log_dir": "~/tetra_experiments",
+    "experiment_name": "depth_avoidance",
+    "scenario": "box4EA_mppi_route13",
+    "local_planner": "mppi",
+    "config_file": "/tmp/tetra_nav2_mppi_fv39gs6x.yaml",
+    "record_bag": true,
+    "record_raw_depth": false,
+    "data_kind": "real",
+    "sample_rate": 10.0,
+    "max_sensor_age": 0.5,
+    "max_odom_gap": 0.5,
+    "max_plausible_speed": 1.5,
+    "velocity_filter_cutoff_hz": 3.0,
+    "stop_speed": 0.02,
+    "stop_yaw_rate": 0.05,
+    "min_stop_duration": 1.0,
+    "base_frame": "base_footprint",
+    "bumper_active_mask": 0,
+    "bumper_active_high": true,
+    "min_free_disk_mb": 512.0,
+    "footprint": "[[0.240,0.260],[-0.490,0.260],[-0.490,-0.260],[0.240,-0.260]]"
+  },
+  "ros_domain_id": "33",
+  "use_sim_time": false,
+  "git_commit": "a370398ab6aab8dc20696c5d7b59d026c96f4237",
+  "git_dirty": true,
+  "config_sha256": "93ef41d3ae83fca7c2c7ea9c3d25f0ac7edcd13e9ee3fad432033a499734fe20",
+  "common_config_sha256": "d32bc1a17b6d65658a351f16f714789725c34c80646839419ce036ac61d8568f",
+  "footprint_xy_m": [
+    [
+      0.24,
+      0.26
+    ],
+    [
+      -0.49,
+      0.26
+    ],
+    [
+      -0.49,
+      -0.26
+    ],
+    [
+      0.24,
+      -0.26
+    ]
+  ]
+}

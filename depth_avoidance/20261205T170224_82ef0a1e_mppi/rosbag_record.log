@@ -1,0 +1,34 @@
+stdin is not a terminal device. Keyboard handling disabled.[INFO] [1796490146.006954392] [rosbag2_recorder]: Press SPACE for pausing/resuming
+[INFO] [1796490146.011860391] [rosbag2_storage]: Opened database '/home/robotdevelop/tetra_experiments/depth_avoidance/20261205T170224_82ef0a1e_mppi/rosbag2/rosbag2_0.db3' for READ_WRITE.
+[INFO] [1796490146.016302656] [rosbag2_recorder]: Listening for topics...
+[INFO] [1796490146.017100127] [rosbag2_recorder]: Event publisher thread: Starting
+[INFO] [1796490146.024641013] [rosbag2_recorder]: Overriding subscription profile for /tf_static
+[INFO] [1796490146.028363800] [rosbag2_recorder]: Subscribed to topic '/tf_static'
+[INFO] [1796490146.032331891] [rosbag2_recorder]: Subscribed to topic '/tf'
+[INFO] [1796490146.051878740] [rosbag2_recorder]: Subscribed to topic '/parameter_events'
+[INFO] [1796490146.083809892] [rosbag2_recorder]: Subscribed to topic '/rosout'
+[INFO] [1796490146.096032222] [rosbag2_recorder]: Subscribed to topic '/odom'
+[INFO] [1796490146.097709268] [rosbag2_recorder]: Overriding subscription profile for /local_costmap/costmap
+[INFO] [1796490146.103729881] [rosbag2_recorder]: Subscribed to topic '/local_costmap/costmap'
+[INFO] [1796490146.111046461] [rosbag2_recorder]: Subscribed to topic '/emg_state'
+[INFO] [1796490146.119991415] [rosbag2_recorder]: Subscribed to topic '/cmd_vel_raw'
+[INFO] [1796490146.126941383] [rosbag2_recorder]: Subscribed to topic '/cmd_vel_nav2'
+[INFO] [1796490146.136241148] [rosbag2_recorder]: Subscribed to topic '/bumper_data'
+[INFO] [1796490146.136597363] [rosbag2_recorder]: Recording...
+[INFO] [1796490146.217289911] [rosbag2_recorder]: Subscribed to topic '/navigate_to_pose/_action/status'
+[INFO] [1796490146.232009722] [rosbag2_recorder]: Subscribed to topic '/navigate_to_pose/_action/feedback'
+[INFO] [1796490146.241353271] [rosbag2_recorder]: Subscribed to topic '/camera1/depth/ground_plane'
+[INFO] [1796490146.250494121] [rosbag2_recorder]: Subscribed to topic '/camera1/depth/obstacle_points'
+[INFO] [1796490146.258388387] [rosbag2_recorder]: Subscribed to topic '/camera1/depth/clearing_points'
+[INFO] [1796490146.261234272] [rosbag2_recorder]: Overriding subscription profile for /global_costmap/costmap
+[INFO] [1796490146.263812990] [rosbag2_recorder]: Subscribed to topic '/global_costmap/costmap'
+[INFO] [1796490146.268298279] [rosbag2_recorder]: Subscribed to topic '/cmd_vel_smoothed'
+[INFO] [1796490146.273737016] [rosbag2_recorder]: Subscribed to topic '/plan'
+[INFO] [1796490146.279105211] [rosbag2_recorder]: Subscribed to topic '/scan'
+[INFO] [1796490146.412576233] [rosbag2_recorder]: Overriding subscription profile for /map
+[INFO] [1796490146.417431928] [rosbag2_recorder]: Subscribed to topic '/map'
+[INFO] [1796490146.425432812] [rosbag2_recorder]: Subscribed to topic '/navigate_through_poses/_action/feedback'
+[INFO] [1796490146.432481617] [rosbag2_recorder]: Subscribed to topic '/navigate_through_poses/_action/status'
+[INFO] [1796490193.768159618] [rosbag2_cpp]: Writing remaining messages from cache to the bag. It may take a while
+[INFO] [1796490193.773941909] [rosbag2_recorder]: Event publisher thread: Exiting
+[INFO] [1796490193.774239489] [rosbag2_recorder]: Recording stopped

@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-12-05T17:42:12.380+00:00",
+  "session_id": "20261205T174212_805fc5b7_rpp",
+  "options": {
+    "log_dir": "~/tetra_experiments",
+    "experiment_name": "depth_avoidance",
+    "scenario": "box4EA_rpp_route13_2",
+    "local_planner": "rpp",
+    "config_file": "/tmp/tetra_nav2_rpp_6pmrtv9v.yaml",
+    "record_bag": true,
+    "record_raw_depth": false,
+    "data_kind": "real",
+    "sample_rate": 10.0,
+    "max_sensor_age": 0.5,
+    "max_odom_gap": 0.5,
+    "max_plausible_speed": 1.5,
+    "velocity_filter_cutoff_hz": 3.0,
+    "stop_speed": 0.02,
+    "stop_yaw_rate": 0.05,
+    "min_stop_duration": 1.0,
+    "base_frame": "base_footprint",
+    "bumper_active_mask": 0,
+    "bumper_active_high": true,
+    "min_free_disk_mb": 512.0,
+    "footprint": "[[0.240,0.260],[-0.490,0.260],[-0.490,-0.260],[0.240,-0.260]]"
+  },
+  "ros_domain_id": "33",
+  "use_sim_time": false,
+  "git_commit": "a370398ab6aab8dc20696c5d7b59d026c96f4237",
+  "git_dirty": true,
+  "config_sha256": "c2ed183984a267d1fc13250391946e1819ec338f5caf6bf525fa5aa911ec98bd",
+  "common_config_sha256": "1be52ba09ee8f2b7ece69b876c6b6367f660daf854ba394e4f15a1c1d3224982",
+  "footprint_xy_m": [
+    [
+      0.24,
+      0.26
+    ],
+    [
+      -0.49,
+      0.26
+    ],
+    [
+      -0.49,
+      -0.26
+    ],
+    [
+      0.24,
+      -0.26
+    ]
+  ],
+  "closed_utc": "2026-12-05T17:43:38.771+00:00",
+  "completed_runs": 1
+}

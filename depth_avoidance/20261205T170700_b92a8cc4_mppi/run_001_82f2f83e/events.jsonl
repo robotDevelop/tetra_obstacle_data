@@ -1,0 +1,2 @@
+{"ros_time_s": 1796490440.3135653, "utc": "2026-12-05T17:07:20.313+00:00", "kind": "goal_started", "run_id": "82f2f83e6c5c0fee8c508950b4145a8a", "action": "navigate_to_pose", "partial_start": false}
+{"ros_time_s": 1796490468.6795652, "utc": "2026-12-05T17:07:48.679+00:00", "kind": "goal_finished", "run_id": "82f2f83e6c5c0fee8c508950b4145a8a", "outcome": "succeeded"}
